@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Hand4Pal</string>
+    <string name="app_logo">App Logo</string>
+    <string name="donation_illustration">Donation illustration</string>
+    <string name="fast_amp_ontime"><![CDATA[Fast & Ontime]]></string>
+    <string name="without_leaving_your_home_you_can_quickly_support_urgent_relief_efforts_for_families_in_gaza">Without leaving your home, you can quickly support urgent relief efforts for families in Gaza.</string>
+    <string name="start_to_donation">Start to donation</string>
+    <string name="want_to_raise_campaign">Want to raise campaign?</string>
+</resources>
